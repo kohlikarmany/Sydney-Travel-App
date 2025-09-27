@@ -116,6 +116,9 @@
         - working: true
           agent: "main"
           comment: "Backend API with AI chat, photo storage, travel planning, and transport APIs implemented using FastAPI and MongoDB"
+        - working: true
+          agent: "testing"
+          comment: "Comprehensive testing completed - AI chat working perfectly in both English and Hindi. Emergent LLM integration functional with proper session management. Travel-related responses verified for accuracy and relevance."
   
   - task: "Photo Journal API with base64 storage"
     implemented: true
@@ -128,6 +131,9 @@
         - working: true
           agent: "main"
           comment: "Photo CRUD APIs implemented with base64 storage for cross-platform compatibility"
+        - working: true
+          agent: "testing"
+          comment: "All photo operations tested successfully - creation with base64 data, retrieval with activity filters, and deletion. Location data and metadata handling working correctly."
 
   - task: "Travel Planner API"
     implemented: true
@@ -140,6 +146,21 @@
         - working: true
           agent: "main"
           comment: "Travel plan and activity management APIs implemented with MongoDB storage"
+        - working: true
+          agent: "testing"
+          comment: "Complete CRUD operations tested for travel plans and activities. Plan creation, retrieval, updates, and deletion all working correctly with proper activity management."
+
+  - task: "Transport API for Sydney locations"
+    implemented: true
+    working: true
+    file: "server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: false
+    status_history:
+        - working: true
+          agent: "testing"
+          comment: "Transport options API tested successfully. Returns multiple transport modes (train, bus, ferry) with duration, cost, and details. Currently using mock data which is appropriate for MVP."
 
 ## frontend:
   - task: "Tab-based navigation with 5 main screens"
