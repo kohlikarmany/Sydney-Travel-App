@@ -15,6 +15,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Location from 'expo-location';
+import { theme } from './theme';
 
 // Import screens
 import HomeScreen from './screens/HomeScreen';
@@ -22,20 +23,6 @@ import PhotoJournalScreen from './screens/PhotoJournalScreen';
 import MapScreen from './screens/MapScreen';
 import PlannerScreen from './screens/PlannerScreen';
 import ChatScreen from './screens/ChatScreen';
-
-// Theme colors (black/white/grey as requested)
-export const theme = {
-  primary: '#000000',
-  secondary: '#4A4A4A',
-  tertiary: '#8E8E8E',
-  background: '#FFFFFF',
-  surface: '#F5F5F5',
-  text: '#000000',
-  textSecondary: '#6B6B6B',
-  border: '#E0E0E0',
-  success: '#4CAF50',
-  error: '#F44336',
-};
 
 const Tab = createBottomTabNavigator();
 
